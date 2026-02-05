@@ -1,0 +1,7 @@
+MetaTrader5
+streamlit
+pandas
+backtesting
+pytz
+PyYAML
+sqlite3

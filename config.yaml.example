@@ -1,0 +1,9 @@
+# SA_Pulse_Trader Configuration File
+# Copy this file to config.yaml and fill in your credentials
+
+account_type: "demo"  # Options: "demo" or "live" (live blocked until day 91)
+mt5_login: [user_to_fill]  # Replace with your MT5 account number
+mt5_password: [user_to_fill]  # Replace with your MT5 password
+mt5_server: "Pepperstone-Demo"  # Broker server name
+account_equity: 1000.0  # Current account balance in USD
+timezone: "Africa/Johannesburg"  # SAST timezone
